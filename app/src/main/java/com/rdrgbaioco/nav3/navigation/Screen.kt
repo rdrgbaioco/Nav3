@@ -1,4 +1,4 @@
-package com.rdrgbaioco.nav3.routes
+package com.rdrgbaioco.nav3.navigation
 
 import androidx.navigation3.runtime.NavKey
 import kotlinx.serialization.Serializable
